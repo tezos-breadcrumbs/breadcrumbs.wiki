@@ -1,1 +1,1 @@
-Made with [❤️](https://emojipedia.org/red-heart/) by some Tezos bakers. 
+Built by bakers, for bakers. 💪 
