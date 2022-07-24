@@ -1,1 +1,1 @@
-Built by bakers, for bakers. 💪 
+Breadcrumbs is built by bakers, for bakers. 💪 
