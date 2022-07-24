@@ -6,6 +6,10 @@ It is built in the spirit of:
 - establishing payout tool accessible to (and open to contribution from) the ecosystem of JS/TS developers.
 - delivering life improvements to bakers
 
+
+
+
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/23177052/180644136-2d2ffd4a-fee5-4261-a9af-61939e52c740.png" />
 </p>
