@@ -20,3 +20,6 @@ It is built in the spirit of:
 - [x] Send Telegram notifications. 
 - [x] Send Discord notifications. 
 - [x] Generate payment files (.csv) for each cycle. 
+
+
+"*" _Rewards attributable to excluded delegators are distributed to other delegators in proportion to their stake. _
