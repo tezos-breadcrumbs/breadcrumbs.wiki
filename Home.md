@@ -13,7 +13,7 @@ It is built in the spirit of:
 - [x] Set separate payment addresses for given delegators.
 - [x] Set minimum payment amounts.
 - [x] Set minimum delegator balances.
-- [x] Exclude given delegators from payment and allocate their share to the rest of the delegator pool (e.g. in case of over-delegation)
+- [x] Exclude given delegators from payment in case of over-delegation*
 - [x] Protect the baker from over-delegation by ring-fencing 10% of the rewards.
 - [x] Allow customized distribution of rewards associated with the baker's bond.
 - [x] Allow customized distribution of fee income.
