@@ -22,4 +22,4 @@ It is built in the spirit of:
 - [x] Generate payment files (.csv) for each cycle. 
 
 
-"*" _Rewards attributable to excluded delegators are distributed to other delegators in proportion to their stake. _
+\* _Rewards attributable to excluded delegators are distributed to other delegators in proportion to their stake. _
